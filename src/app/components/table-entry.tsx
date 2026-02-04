@@ -211,7 +211,7 @@ export function TableEntry() {
 
   return (
     <div className="p-6">
-      <h2 className="text-2xl mb-4">产品BOM快速录入 - 表格模式</h2>
+      <h2 className="text-2xl mb-4">产品BOM录入1</h2>
       
       <div className="overflow-x-auto">
         <table className="w-full border-collapse">

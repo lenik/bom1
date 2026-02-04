@@ -26,7 +26,7 @@ export default function App() {
                   : "text-gray-600 hover:bg-gray-100"
               }`}
             >
-              产品BOM快速录入1 - 表格模式
+              产品BOM录入1
             </button>
             <button
               onClick={() => setActiveTab("card")}
@@ -36,7 +36,7 @@ export default function App() {
                   : "text-gray-600 hover:bg-gray-100"
               }`}
             >
-              产品BOM快速录入2 - 卡片模式
+              产品BOM录入2
             </button>
           </div>
         </div>
